@@ -5,12 +5,19 @@
 # Field names (like title or genre) must match the first row of
 # collection.csv. The README has the full list of settings.
 
-title: Movie Night
-tagline: Twenty-four movies worth a big bowl of popcorn
-by: CS 1101
-about: Click any movie to see its reviews, and what to watch next.
+# SETTINGS: how your collection's website looks.
+#
+# Each line is a setting name, a colon, then its value.
+# Lines that start with # are notes. The website ignores them.
+# Field names (like title or genre) must match the first row of
+# collection.csv. The README has the full list of settings.
+
+title: Best-Selling Video Games
+tagline: Twenty-four of the best-selling video games of all time
+by: Tailer Hunter
+about: Explore the best-selling video games, their genres, developers, and release years.
 theme: gallery
-items: movies
+items: games
 
 # The cards in the gallery
 card title: title
@@ -19,9 +26,10 @@ card image: image
 card shape: tall
 
 # Search, filters and sorting
-search: title, director
-filters: genre, director
-sort: title, year, runtime
+search: title, studio
+filters: genre, studio
+sort: title, year, ranking
 
-# The fields on each movie's page, in this order
-details: year, genre, director, runtime
+# The fields on each game's page, in this order
+details: year, genre, studio, ranking
+
