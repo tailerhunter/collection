@@ -1,4 +1,4 @@
-id,title,year,genre,studio,ranking,image
+id,title,year,genre,studio,ranking,image,credit
 tetris,Tetris,1988,Puzzle,Various,1,
 minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,
 gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,
