@@ -27,7 +27,7 @@ card shape: tall
 
 # Search, filters and sorting
 search: title, studio
-filters: genre, studio
+filters: genre, studio, platform
 sort: title, year, ranking
 
 # The fields on each game's page, in this order
