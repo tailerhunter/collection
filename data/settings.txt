@@ -31,5 +31,5 @@ filters: genre, studio
 sort: title, year, ranking
 
 # The fields on each game's page, in this order
-details: year, genre, studio, ranking, link
+details: year, genre, studio, ranking, platform, description, link
 
