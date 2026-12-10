@@ -1,9 +1,9 @@
 id,title,year,genre,studio,ranking,image,credit
-tetris,Tetris,1988,Puzzle,Various,1,
-minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,
-gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,
-rdr-2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,4,
-wii-sports,Wii Sports,2006,Sports,Nintendo EAD,5,
+tetris,Tetris,1988,Puzzle,Various,1,images/tetris_cover.jpg,"Ebay listing"
+minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,images/minecraft_cover.png,"Reddit"
+gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,images/gta_v_cover.png,"Wikipedia"
+rdr-2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,4,images/rdr_2_cover.jpg,"Ebay listing"
+wii-sports,Wii Sports,2006,Sports,Nintendo EAD,5,images/wii_sports_cover.jpg,"Glitchwave"
 mario-kart-8,Mario Kart 8/Deluxe,2014,Racing,Nintendo EAD / Nintendo EPD,6,
 pubg-battlegrounds,PUBG: Battlegrounds,2017,Battle Royale,PUBG Studios,7,
 terraria,Terraria,2011,Sandbox; Action-Adventure,Re-Logic,8,
@@ -11,7 +11,7 @@ skyrim,The Elder Scrolls V: Skyrim,2011,Action RPG,Bethesda Game Studios,9,
 witcher-3,The Witcher 3: Wild Hunt,2015,Action RPG,CD Projekt Red,10,
 super-mario-bros,Super Mario Bros.,1985,Platformer,Nintendo R&D4,11,
 human-fall-flat,Human: Fall Flat,2016,Physics Puzzle,No Brakes Games,12,
-animal-crossing-new-horizons,Animal Crossing: New Horizons,2020,Life Simulation,Nintendo EPD,13, images/animal_crossing_cover.jpg ,"Nintendo official promotional artwork"
+animal-crossing-new-horizons,Animal Crossing: New Horizons,2020,Life Simulation,Nintendo EPD,13,images/animal_crossing_cover.jpg,"Nintendo official promotional artwork"
 the-sims,The Sims,2000,Life Simulation,Maxis,14,
 stardew-valley,Stardew Valley,2016,Farming Simulation,ConcernedApe,15,
 overwatch,Overwatch,2016,Hero Shooter,Blizzard Entertainment,16,
