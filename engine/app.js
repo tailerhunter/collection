@@ -23,23 +23,31 @@ const App = (() => {
     return found.filter(Boolean);
   }
 
-  function rebuild(files) {
-    S.files = files;
-    S.db = D.build(files);
-    S.imageProblems = [];
-    const db = S.db;
-    document.body.className = "theme-" + db.theme + " shape-" + db.shape;
-    document.title = db.title;
-    $("title").textContent = db.title;
-    show("tagline", db.tagline);
-    show("byline", db.by ? "by " + db.by : "");
-    show("about", db.about);
-    $("search").placeholder = `Search ${db.items}…`;
-    checkImages();
-    buildControls();
-    renderGrid();
-    showBadge();
-  }
+function rebuild(files) {
+  S.files = files;
+  S.db = D.build(files);
+  S.imageProblems = [];
+  const db = S.db;
+
+  // i keep the selected theme when i rebuild the collection.
+  const savedTheme = localStorage.getItem("collection-theme");
+  const theme = savedTheme || db.theme;
+
+  document.body.className = "theme-" + theme + " shape-" + db.shape;
+
+  document.title = db.title;
+  $("title").textContent = db.title;
+  show("tagline", db.tagline);
+  show("byline", db.by ? "by " + db.by : "");
+  show("about", db.about);
+  $("search").placeholder = `Search ${db.items}…`;
+  checkImages();
+  buildControls();
+  renderGrid();
+  showBadge();
+
+  $("btn-theme").textContent = theme === "night" ? "☀️ Light mode" : "🌙 Dark mode";
+}
 
   function show(id, text) {
     $(id).textContent = text;
@@ -722,16 +730,17 @@ const App = (() => {
     $("btn-ask").onclick = askPanel;
     $("btn-draft").onclick = () => Draft.open(S.draft);
     $("btn-problems").onclick = () => openPanel("Problems", problemList(problems()));
-    // i switch between the light and dark themes.
-    $("btn-theme").onclick = () => {
-      const dark = document.body.classList.contains("theme-night");
-      const nextTheme = dark ? "gallery" : "night";
+// i switch between the light and dark themes.
+$("btn-theme").onclick = () => {
+  const dark = document.body.classList.contains("theme-night");
+  const nextTheme = dark ? "gallery" : "night";
 
-      document.body.classList.remove("theme-gallery", "theme-night");
-      document.body.classList.add("theme-" + nextTheme);
+  localStorage.setItem("collection-theme", nextTheme);
+  document.body.classList.remove("theme-gallery", "theme-night");
+  document.body.classList.add("theme-" + nextTheme);
 
-      $("btn-theme").textContent = dark ? "🌙 Dark mode" : "☀️ Light mode";
-    };
+  $("btn-theme").textContent = dark ? "🌙 Dark mode" : "☀️ Light mode";
+};
 
     $("panel-close").onclick = closePanel;
     $("panel").onclick = (e) => { if (e.target.id === "panel") closePanel(); };
