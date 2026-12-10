@@ -1,5 +1,5 @@
-id,title,year,genre,studio,ranking,image,credit
-tetris,Tetris,1988,Puzzle,Various,1,images/tetris_cover.jpg,"Ebay listing"
+id,title,year,genre,studio,ranking,image,credit,link
+tetris,Tetris,1988,Puzzle,Various,1,images/tetris_cover.jpg,"Ebay listing",https://tetris.com
 minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,images/minecraft_cover.png,"Reddit"
 gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,images/gta_v_cover.png,"Wikipedia"
 rdr-2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,4,images/rdr_2_cover.jpg,"Ebay listing"
