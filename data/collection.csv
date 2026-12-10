@@ -1,25 +1,25 @@
 id,title,year,genre,studio,ranking,image,credit,link
 tetris,Tetris,1988,Puzzle,Various,1,images/tetris_cover.jpg,"Ebay listing",https://tetris.com
-minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,images/minecraft_cover.png,"Reddit"
-gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,images/gta_v_cover.png,"Wikipedia"
-rdr-2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,4,images/rdr_2_cover.jpg,"Ebay listing"
-wii-sports,Wii Sports,2006,Sports,Nintendo EAD,5,images/wii_sports_cover.jpg,"Glitchwave"
-mario-kart-8,Mario Kart 8/Deluxe,2014,Racing,Nintendo EAD / Nintendo EPD,6,images/mario_kart_8.jpg,"Wikipedia"
-pubg-battlegrounds,PUBG: Battlegrounds,2017,Battle Royale,PUBG Studios,7,images/pubg_cover.png,"Wikipedia"
-terraria,Terraria,2011,Sandbox; Action-Adventure,Re-Logic,8,images/terraria_cover.jpg,"Reddit"
-skyrim,The Elder Scrolls V: Skyrim,2011,Action RPG,Bethesda Game Studios,9,images/skyrim_cover.png,"Wikipedia"
-witcher-3,The Witcher 3: Wild Hunt,2015,Action RPG,CD Projekt Red,10,images/witcher_3_cover.jpg,"Instagram"
-super-mario-bros,Super Mario Bros.,1985,Platformer,Nintendo R&D4,11,images/super_mario_bros_cover.jpg,"Ebay listing"
-human-fall-flat,Human: Fall Flat,2016,Physics Puzzle,No Brakes Games,12,images/human_fall_flat_cover.jpg,"Displate"
-animal-crossing-new-horizons,Animal Crossing: New Horizons,2020,Life Simulation,Nintendo EPD,13,images/animal_crossing_cover.jpg,"Nintendo official promotional artwork"
-the-sims,The Sims,2000,Life Simulation,Maxis,14,images/the_sims_cover.png,"Reddit"
-stardew-valley,Stardew Valley,2016,Farming Simulation,ConcernedApe,15,images/stardew_valley_cover.png,"Wikipedia"
-overwatch,Overwatch,2016,Hero Shooter,Blizzard Entertainment,16,images/overwatch_cover.jpg,"Wikipedia"
-pokemon-red-blue-yellow,Pokémon Red/Blue/Yellow,1996,Role-Playing,Game Freak,17,images/pokemon_red_cover.webp,"VG247"
-wii-fit,Wii Fit/Plus,2007,Fitness,Nintendo EAD,18,images/wii_fit_cover.webp,"Nintendo Fandom"
-cod-black-ops-3,Call of Duty: Black Ops III,2015,First-Person Shooter,Treyarch,19,images/cod_bo3_cover.jpg,"Wikipedia"
-cod-modern-warfare,Call of Duty: Modern Warfare,2019,First-Person Shooter,Infinity Ward,20,images/cod_mw_cover.jpg,"Wikipedia"
-sonic-the-hedgehog,Sonic the Hedgehog,1991,Platformer,Sonic Team,21,images/sonic_cover.jpg,"Ebay listing"
-payday-2,Payday 2,2013,First-Person Shooter,Overkill Software,22,images/payday_2_cover.jpg,"Wikipedia"
-cyberpunk-2077,Cyberpunk 2077,2020,Action RPG,CD Projekt Red,23,images/cyberpunk_2077_cover.jpg,"Glitchwave"
-hogwarts-legacy,Hogwarts Legacy,2023,Action RPG,Avalanche Software,24,images/hogwarts_legacy_cover.jpeg,"Reddit"
+minecraft,Minecraft,2011,Sandbox,Mojang Studios,2,images/minecraft_cover.png,"Reddit",https://www.minecraft.net/en-us
+gta-5,Grand Theft Auto V,2013,Action-Adventure,Rockstar North,3,images/gta_v_cover.png,"Wikipedia",https://www.rockstargames.com/gta-v
+rdr-2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,4,images/rdr_2_cover.jpg,"Ebay listing",https://www.rockstargames.com/reddeadredemption2
+wii-sports,Wii Sports,2006,Sports,Nintendo EAD,5,images/wii_sports_cover.jpg,"Glitchwave",https://www.rockstargames.com/reddeadredemption2
+mario-kart-8,Mario Kart 8/Deluxe,2014,Racing,Nintendo EAD / Nintendo EPD,6,images/mario_kart_8.jpg,"Wikipedia",https://www.nintendo.com/us/store/products/mario-kart-8-deluxe-switch/
+pubg-battlegrounds,PUBG: Battlegrounds,2017,Battle Royale,PUBG Studios,7,images/pubg_cover.png,"Wikipedia",https://pubg.com/en/events/2026goldenegg
+terraria,Terraria,2011,Sandbox; Action-Adventure,Re-Logic,8,images/terraria_cover.jpg,"Reddit",https://terraria.org
+skyrim,The Elder Scrolls V: Skyrim,2011,Action RPG,Bethesda Game Studios,9,images/skyrim_cover.png,"Wikipedia",https://elderscrolls.bethesda.net/en-US/skyrim
+witcher-3,The Witcher 3: Wild Hunt,2015,Action RPG,CD Projekt Red,10,images/witcher_3_cover.jpg,"Instagram",www.thewitcher.com/us/en/witcher3
+super-mario-bros,Super Mario Bros.,1985,Platformer,Nintendo R&D4,11,images/super_mario_bros_cover.jpg,"Ebay listing",https://en.wikipedia.org/wiki/Super_Mario_Bros.
+human-fall-flat,Human: Fall Flat,2016,Physics Puzzle,No Brakes Games,12,images/human_fall_flat_cover.jpg,"Displate",https://www.humanfallflat.com
+animal-crossing-new-horizons,Animal Crossing: New Horizons,2020,Life Simulation,Nintendo EPD,13,images/animal_crossing_cover.jpg,"Nintendo official promotional artwork",www.nintendo.com/us/store/products/animal-crossing-new-horizons-switch/
+the-sims,The Sims,2000,Life Simulation,Maxis,14,images/the_sims_cover.png,"Reddit",https://www.ea.com/games/the-sims
+stardew-valley,Stardew Valley,2016,Farming Simulation,ConcernedApe,15,images/stardew_valley_cover.png,"Wikipedia",www.stardewvalley.net/
+overwatch,Overwatch,2016,Hero Shooter,Blizzard Entertainment,16,images/overwatch_cover.jpg,"Wikipedia",https://overwatch.blizzard.com/en-us/
+pokemon-red-blue-yellow,Pokémon Red/Blue/Yellow,1996,Role-Playing,Game Freak,17,images/pokemon_red_cover.webp,"VG247",https://www.pokemon.com/us
+wii-fit,Wii Fit/Plus,2007,Fitness,Nintendo EAD,18,images/wii_fit_cover.webp,"Nintendo Fandom",https://en.wikipedia.org/wiki/Wii_Fit
+cod-black-ops-3,Call of Duty: Black Ops III,2015,First-Person Shooter,Treyarch,19,images/cod_bo3_cover.jpg,"Wikipedia",https://www.activision.com/games/call-of-duty/call-of-duty-black-ops-3
+cod-modern-warfare,Call of Duty: Modern Warfare,2019,First-Person Shooter,Infinity Ward,20,images/cod_mw_cover.jpg,"Wikipedia",https://www.activision.com/games/call-of-duty/call-of-duty-modern-warfare
+sonic-the-hedgehog,Sonic the Hedgehog,1991,Platformer,Sonic Team,21,images/sonic_cover.jpg,"Ebay listing",https://www.sega.com
+payday-2,Payday 2,2013,First-Person Shooter,Overkill Software,22,images/payday_2_cover.jpg,"Wikipedia",https://www.paydaythegame.com/payday2/
+cyberpunk-2077,Cyberpunk 2077,2020,Action RPG,CD Projekt Red,23,images/cyberpunk_2077_cover.jpg,"Glitchwave",https://www.cyberpunk.net/us/en/
+hogwarts-legacy,Hogwarts Legacy,2023,Action RPG,Avalanche Software,24,images/hogwarts_legacy_cover.jpeg,"Reddit",https://www.hogwartslegacy.com/en-us
