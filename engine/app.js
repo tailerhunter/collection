@@ -722,6 +722,17 @@ const App = (() => {
     $("btn-ask").onclick = askPanel;
     $("btn-draft").onclick = () => Draft.open(S.draft);
     $("btn-problems").onclick = () => openPanel("Problems", problemList(problems()));
+    // switch between the light and dark themes.
+    $("btn-theme").onclick = () => {
+      const dark = document.body.classList.contains("theme-night");
+      const nextTheme = dark ? "gallery" : "night";
+
+      document.body.classList.remove("theme-gallery", "theme-night");
+      document.body.classList.add("theme-" + nextTheme);
+
+      $("btn-theme").textContent = dark ? "🌙 Dark mode" : "☀️ Light mode";
+    };
+    
     $("panel-close").onclick = closePanel;
     $("panel").onclick = (e) => { if (e.target.id === "panel") closePanel(); };
     addEventListener("keydown", (e) => {
