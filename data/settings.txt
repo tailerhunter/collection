@@ -16,7 +16,7 @@ title: Best-Selling Video Games
 tagline: Twenty-four of the best-selling video games of all time
 by: Tailer Hunter
 about: Explore the best-selling video games, their genres, developers, and release years.
-theme: gallery
+theme: garden
 items: games
 
 # The cards in the gallery
