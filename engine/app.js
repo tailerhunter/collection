@@ -6,7 +6,7 @@ const App = (() => {
   const $ = (id) => document.getElementById(id);
   const D = Database;
   const S = { db: null, live: [], files: [], draft: null, imageProblems: [], shown: [], open: null, ready: false,
-    ask: null };
+  ask: null, favorites: new Set(), favoritesOnly: false };
 
   // ---------- loading ----------
 
@@ -117,6 +117,11 @@ const App = (() => {
     const db = S.db;
     const q = D.norm($("search").value);
     let rows = db.rows;
+
+    if (S.favoritesOnly) {
+      rows = rows.filter((r) => S.favorites.has(r.id));
+    }
+
     if (q) rows = rows.filter((r) => db.search.some((f) => D.norm(r.values[f] || "").includes(q)));
     for (const sel of $("filters").querySelectorAll("select")) {
       if (!sel.value) continue;
@@ -128,12 +133,31 @@ const App = (() => {
   }
 
   function filtered() {
-    return !!$("search").value.trim() || [...$("filters").querySelectorAll("select")].some((s) => s.value);
+    return !!$("search").value.trim() ||
+      [...$("filters").querySelectorAll("select")].some((s) => s.value) ||
+      S.favoritesOnly;
   }
 
   function clearFilters() {
     $("search").value = "";
     for (const sel of $("filters").querySelectorAll("select")) sel.value = "";
+    S.favoritesOnly = false;
+    renderGrid();
+  }
+
+  // i switch between showing every game and only my favorites.
+  function toggleFavoritesOnly() {
+    S.favoritesOnly = !S.favoritesOnly;
+    renderGrid();
+  }
+
+  // i add or remove a game from my temporary favorites.
+  function toggleFavorite(id) {
+    if (S.favorites.has(id)) {
+      S.favorites.delete(id);
+    } else {
+      S.favorites.add(id);
+    }
     renderGrid();
   }
 
@@ -146,7 +170,19 @@ const App = (() => {
     grid.innerHTML = "";
     const count = $("count");
     count.innerHTML = `Showing ${S.shown.length} of ${db.rows.length} ${esc(db.items)}`;
-    if (filtered()) {
+
+    // i add a button that lets me switch between all games and favorites.
+    const favoriteButton = document.createElement("button");
+    favoriteButton.type = "button";
+    favoriteButton.className = "link";
+    favoriteButton.textContent = S.favoritesOnly
+      ? `Show all games (${S.favorites.size} favorites)`
+      : `♥ Show favorites (${S.favorites.size})`;
+    favoriteButton.onclick = toggleFavoritesOnly;
+    count.append(" · ", favoriteButton);
+
+    if (filtered() && (!S.favoritesOnly || $("search").value.trim() ||
+      [...$("filters").querySelectorAll("select")].some((s) => s.value))) {
       const b = document.createElement("button");
       b.type = "button";
       b.className = "link";
@@ -154,6 +190,7 @@ const App = (() => {
       b.onclick = clearFilters;
       count.append(" · ", b);
     }
+
     if (!db.rows.length) {
       grid.innerHTML = `<p class="empty">There's nothing in the collection yet. Open <strong>Problems</strong> above to see why, or add rows to <code>data/collection.csv</code>.</p>`;
       return;
@@ -167,25 +204,50 @@ const App = (() => {
 
   function card(r) {
     const db = S.db;
+
+    const wrapper = document.createElement("div");
+    wrapper.className = "card-wrap";
+
     const b = document.createElement("button");
     b.type = "button";
     b.className = "card";
     b.dataset.id = r.id;
     b.appendChild(cover(r));
+
     const t = document.createElement("span");
     t.className = "card-title";
     t.textContent = (db.cardTitle && r.values[db.cardTitle]) || r.id || "(no title)";
     b.appendChild(t);
+
     const sub = db.cardSubtitle ? r.values[db.cardSubtitle] : "";
     const avg = D.average(db, r.id);
+
     if (sub || avg !== null) {
       const s = document.createElement("span");
       s.className = "card-sub";
       s.textContent = [sub, avg !== null ? "★ " + avg.toFixed(1) : ""].filter(Boolean).join(" · ");
       b.appendChild(s);
     }
+
     b.onclick = () => openItem(r);
-    return b;
+
+    const favorite = document.createElement("button");
+    favorite.type = "button";
+    favorite.className = "card-favorite";
+    favorite.textContent = S.favorites.has(r.id) ? "♥" : "♡";
+    favorite.setAttribute(
+      "aria-label",
+      S.favorites.has(r.id) ? "Remove from favorites" : "Add to favorites"
+    );
+    favorite.onclick = (event) => {
+      event.stopPropagation();
+      toggleFavorite(r.id);
+    };
+
+    wrapper.appendChild(b);
+    wrapper.appendChild(favorite);
+
+    return wrapper;
   }
 
   // A cover: the picture if there is one, otherwise one made from the title.
